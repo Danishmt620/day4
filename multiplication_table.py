@@ -1,0 +1,15 @@
+# multiplication_table.py
+
+number = int(input("Enter a number: "))
+
+print("\nMultiplication Table of", number)
+
+for i in range(1, 11):
+    print(f"{number} x {i} = {number * i}")# multiplication_table.py
+
+number = int(input("Enter a number: "))
+
+print("\nMultiplication Table of", number)
+
+for i in range(1, 11):
+    print(f"{number} x {i} = {number * i}")
